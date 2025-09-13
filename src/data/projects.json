@@ -1,0 +1,115 @@
+[
+  {
+    "id": 1,
+    "title": "Sajilobasai",
+    "subtitle": "Room Finding System",
+    "description": "A comprehensive room finding platform that connects room seekers with property owners. Features advanced search filters, real-time availability, secure booking system, and integrated payment processing.",
+    "longDescription": "Sajilobasai is a full-featured room rental platform designed to simplify the process of finding and renting rooms. The platform includes user authentication, property listings, advanced search and filtering, real-time messaging between renters and property owners, and secure payment integration.",
+    "thumbnail": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1200&h=800&fit=crop&auto=format&q=80",
+    "technologies": ["React.js", "Node.js", "MongoDB", "Express.js", "Socket.io", "Stripe"],
+    "date": "2024",
+    "status": "completed",
+    "liveUrl": "https://sajilobasai.com",
+    "githubUrl": "https://github.com/asish/sajilobasai",
+    "client": "Personal Project",
+    "duration": "3 months",
+    "role": "Full-Stack Developer",
+    "category": "Web Application",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1200&h=800&fit=crop&auto=format&q=80",
+        "title": "Homepage & Search",
+        "description": "The landing page features an intuitive search interface where users can filter rooms by location, price range, amenities, and availability. The design emphasizes ease of use with a clean, modern aesthetic.",
+        "features": [
+          "Advanced search filters with real-time results",
+          "Interactive map integration for location-based search",
+          "Responsive design optimized for all devices",
+          "User authentication and profile management"
+        ]
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1200&h=800&fit=crop&auto=format&q=80",
+        "title": "Room Listings & Details",
+        "description": "Detailed room listings with high-quality images, comprehensive descriptions, and interactive features. Property owners can easily manage their listings with a user-friendly dashboard.",
+        "features": [
+          "Image gallery with lightbox functionality",
+          "Real-time availability calendar",
+          "Direct messaging between users and property owners",
+          "Booking system with payment integration"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Project Overview",
+        "content": "Sajilobasai addresses the common challenges faced by room seekers and property owners in Nepal. The platform provides a centralized solution where users can easily find, compare, and book rooms while property owners can efficiently manage their listings and communicate with potential tenants."
+      },
+      {
+        "title": "Technical Implementation",
+        "content": "The application is built using the MERN stack with additional technologies for enhanced functionality. React.js powers the frontend with component-based architecture, while Node.js and Express.js handle the backend API development. MongoDB serves as the database for storing user profiles, room listings, and booking information. Socket.io enables real-time messaging between users."
+      },
+      {
+        "title": "Key Features",
+        "content": "The platform includes advanced search functionality with multiple filters, real-time messaging system, secure payment processing through Stripe integration, user authentication and authorization, responsive design for mobile and desktop users, and an admin dashboard for managing the platform."
+      },
+      {
+        "title": "Challenges & Solutions",
+        "content": "One of the main challenges was implementing real-time features while maintaining performance. This was solved by optimizing database queries and implementing efficient caching strategies. Another challenge was ensuring secure payment processing, which was addressed by integrating Stripe's robust payment infrastructure."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "PDF Generator",
+    "subtitle": "Document Automation Tool",
+    "description": "An automated PDF generation system that creates professional documents from templates. Supports dynamic content insertion, custom styling, batch processing, and template management.",
+    "longDescription": "A powerful PDF generation tool built for businesses and developers who need to create professional documents programmatically. Features include template management, dynamic data binding, custom styling options, and bulk document generation capabilities.",
+    "thumbnail": "https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=1200&h=800&fit=crop&auto=format&q=80",
+    "technologies": ["React.js", "jsPDF", "HTML2Canvas", "Tailwind CSS", "Node.js"],
+    "date": "2023",
+    "status": "completed",
+    "githubUrl": "https://github.com//pdf-generator",
+    "client": "Open Source Project",
+    "duration": "2 months",
+    "role": "Frontend Developer",
+    "category": "Automation Tool",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=1200&h=800&fit=crop&auto=format&q=80",
+        "title": "Template Designer",
+        "description": "An intuitive drag-and-drop template designer that allows users to create custom PDF layouts with text fields, images, tables, and formatting options.",
+        "features": [
+          "Visual template editor with drag-and-drop functionality",
+          "Pre-built template library for common document types",
+          "Custom styling options including fonts, colors, and layouts",
+          "Real-time preview of generated documents"
+        ]
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1200&h=800&fit=crop&auto=format&q=80",
+        "title": "Batch Processing",
+        "description": "Efficient batch processing system that can generate hundreds of documents simultaneously with different data sets, perfect for bulk operations like invoices or certificates.",
+        "features": [
+          "CSV/JSON data import for batch processing",
+          "Progress tracking for large batch operations",
+          "Error handling and validation for data integrity",
+          "Export options including ZIP archives for bulk downloads"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Project Overview",
+        "content": "The PDF Generator tool was created to solve the common problem of manually creating repetitive documents. It provides an automated solution for businesses, educators, and developers who need to generate professional PDFs programmatically or in bulk."
+      },
+      {
+        "title": "Technical Architecture",
+        "content": "Built with React.js for the user interface, the application uses jsPDF for PDF generation and HTML2Canvas for converting HTML elements to images. The modular architecture allows for easy extension and customization of document templates."
+      },
+      {
+        "title": "Use Cases",
+        "content": "The tool is particularly useful for generating invoices, certificates, reports, letters, and other business documents. It supports dynamic data insertion, making it ideal for scenarios where the same template needs to be used with different data sets."
+      }
+    ]
+  }
+]

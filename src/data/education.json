@@ -1,0 +1,43 @@
+[
+  {
+  "degree": "Bachelor of Science in Computer Science and Information Technology (BSc CSIT)",
+  "institution": "St. Lawrence College",
+  "year": "2021 - Present",
+  "location": "Chabahil, Kathmandu, Nepal",
+  "description": "Currently pursuing Bachelor's degree under Tribhuvan University with comprehensive study in computer science, software engineering, and information technology. Expected to graduate in 6 months.",
+  "highlights": [
+    "Studied advanced programming concepts and software engineering principles",
+    "Gained expertise in database management and web technologies",
+    "Completed various projects including web applications and system designs",
+    "Developed strong foundation in algorithms, data structures, and system analysis"
+  ]
+  },
+    {
+      "degree": "Higher Secondary Education (Grade XII)",
+      "institution": "Reliance International Academy",
+      "year": "2018 - 2021",
+      "period": "2077 B.S. (2021 A.D.)",
+      "location": "Saraswati Nagar, Chabahil, Kathmandu",
+      "description": "Completed Grade XII under the National Examinations Board (NEB), Nepal.",
+      "details": {
+        "NEB Registration No.": "767656137",
+        "NEB Symbol No.": "27611931",
+        "Character": "Good"
+      },
+      "grade": "GPA: 3.2"
+    },
+    {
+      "degree": "Secondary Education Examination (S.E.E.)",
+      "institution": "Tribhuvan Secondary School",
+      "year": "2018",
+      "period": "2074 B.S.",
+      "location": "Aiselukharka-03, Khotang, Nepal",
+      "description": "Completed the S.E.E. examination as a regular student.",
+      "details": {
+        "Registration No.": "7412000001",
+        "Symbol No.": "0120330 B",
+        "Character": "Good"
+      },
+      "grade": "GPA: 3.05"
+    }
+]

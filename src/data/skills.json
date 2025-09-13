@@ -1,0 +1,68 @@
+{
+  "categories": [
+    {
+      "name": "Frontend",
+      "skills": [
+        {
+          "name": "JavaScript",
+          "icon": "⚡"
+        },
+        {
+          "name": "React",
+          "icon": "⚛️"
+        },
+        {
+          "name": "Next.js",
+          "icon": "🔺"
+        },
+        {
+          "name": "Tailwind CSS",
+          "icon": "🎨"
+        },
+        {
+          "name": "Bootstrap",
+          "icon": "🅱️"
+        }
+      ]
+    },
+    {
+      "name": "Backend",
+      "skills": [
+        {
+          "name": "Node.js",
+          "icon": "🟢"
+        },
+        {
+          "name": "Express.js",
+          "icon": "🚀"
+        }
+      ]
+    },
+    {
+      "name": "Database",
+      "skills": [
+        {
+          "name": "MySQL",
+          "icon": "🐬"
+        },
+        {
+          "name": "MongoDB",
+          "icon": "🍃"
+        }
+      ]
+    },
+    {
+      "name": "Tools",
+      "skills": [
+        {
+          "name": "Git",
+          "icon": "📝"
+        },
+        {
+          "name": "AWS",
+          "icon": "☁️"
+        }
+      ]
+    }
+  ]
+}

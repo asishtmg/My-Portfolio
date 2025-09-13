@@ -1,0 +1,41 @@
+{
+  "title": "Hello, I'm Asish Tamang!",
+  "description": [
+    "I'm a frontend web developer dedicated to turning ideas into creative solutions. I specialize in creating seamless and intuitive user experiences.",
+    "My approach focuses on creating scalable, high-performing solutions tailored to both user needs and business objectives. By prioritizing performance, accessibility, and responsiveness, I strive to deliver experiences that not only engage users but also drive tangible results.",
+    "When I'm not coding, you can find me exploring new technologies, contributing to open-source projects, or working on innovative web solutions. I believe in continuous learning and staying updated with the latest trends in web development and design."
+  ],
+  "contact": {
+    "email": "asishempire5634@gmail.com",
+    "phone": "984-123-4567",
+    "location": "Remote / Available Worldwide"
+  },
+  "stats": [
+    {
+      "value": "6+",
+      "label": "Months Experience"
+    },
+    {
+      "value": "2+",
+      "label": "Projects Completed"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Web Development",
+      "icon": "Code"
+    },
+    {
+      "name": "UI/UX Design",
+      "icon": "Palette"
+    },
+    {
+      "name": "Innovation",
+      "icon": "Rocket"
+    },
+    {
+      "name": "Problem Solving",
+      "icon": "Heart"
+    }
+  ]
+}
